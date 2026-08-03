@@ -74,8 +74,8 @@ python --version
 If you have Git installed:
 
 ```bash
-git clone https://github.com/your-username/log_analysis_tool.git
-cd log_analysis_tool
+git clone https://github.com/ayorex11/log-analysis.git
+cd log-analysis
 ```
 
 Or download the ZIP from GitHub and extract it, then open a terminal inside the folder.
